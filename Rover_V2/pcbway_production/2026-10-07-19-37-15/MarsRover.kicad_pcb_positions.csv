@@ -1,0 +1,46 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+109.75,-103.0,0.0,top,C1,,,CP_Radial_D6.3mm_P2.50mm,100u/10V,tht
+134.0,-87.0,0.0,top,C10,,,C_0805_2012Metric,100n,smt
+111.0,-67.5,0.0,top,C11,,,CP_Radial_D5.0mm_P2.00mm,47u/10V,tht
+147.0,-67.5,0.0,top,C12,,,CP_Radial_D5.0mm_P2.00mm,47u/10V,tht
+120.0,-92.0,0.0,top,C2,,,C_0805_2012Metric,10u/25V,smt
+122.0,-77.0,0.0,top,C3,,,C_0805_2012Metric,100n,smt
+138.0,-77.0,0.0,top,C4,,,C_0805_2012Metric,100n,smt
+124.0,-92.0,0.0,top,C5,,,C_0805_2012Metric,100n,smt
+128.0,-92.0,0.0,top,C6,,,C_0805_2012Metric,10u/25V,smt
+132.0,-92.0,0.0,top,C7,,,C_0805_2012Metric,100n,smt
+136.0,-92.0,0.0,top,C8,,,C_0805_2012Metric,100n,smt
+126.0,-87.0,0.0,top,C9,,,C_0805_2012Metric,100n,smt
+108.19,-82.0,0.0,top,D1,,,D_DO-41_SOD81_P7.62mm_Horizontal,1N5819,tht
+144.19,-82.0,0.0,top,D2,,,D_DO-41_SOD81_P7.62mm_Horizontal,1N5819,tht
+100.5,-100.0,180.0,bottom,J2,,,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,"JST-PH 2,0",tht
+97.73,-62.6,0.0,top,LED1,,,LED_D3.0mm,gelb - vorne links,tht
+159.73,-62.6,0.0,top,LED2,,,LED_D3.0mm,gelb - vorne rechts,tht
+97.73,-109.5,0.0,top,LED3,,,LED_D3.0mm,rot - hinten links,tht
+159.73,-109.5,0.0,top,LED4,,,LED_D3.0mm,rot - hinten rechts,tht
+97.73,-68.5,90.0,top,M1,,,PinHeader_1x02_P2.54mm_Vertical,Vibrationsmotor links,tht
+159.73,-68.5,90.0,top,M2,,,PinHeader_1x02_P2.54mm_Vertical,Vibrationsmotor rechts,tht
+118.25,-65.55,0.0,bottom,OS1,,,Vishay_TCRT5000,TCRT5000 links,tht
+141.75,-63.01,180.0,bottom,OS2,,,Vishay_TCRT5000,TCRT5000 rechts,tht
+110.0,-77.0,0.0,top,Q1,,,SOT-23,AO3400A,smt
+150.6,-77.0,0.0,top,Q2,,,SOT-23,AO3400A,smt
+114.0,-77.0,0.0,top,R1,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100R,smt
+149.69,-62.6,0.0,top,R10,,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,220R,tht
+103.19,-109.5,0.0,top,R11,,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,220R,tht
+149.19,-109.5,0.0,top,R12,,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,220R,tht
+150.0,-104.0,90.0,top,R16,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100k,smt
+154.0,-104.0,-90.0,top,R17,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100k,smt
+146.5,-77.0,0.0,top,R2,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100R,smt
+118.0,-77.0,0.0,top,R3,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100k,smt
+142.0,-77.0,0.0,top,R4,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,100k,smt
+108.19,-87.0,0.0,top,R5,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,150R,smt
+144.19,-87.0,0.0,top,R6,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,150R,smt
+108.19,-92.0,0.0,top,R7,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,10k,smt
+144.19,-92.0,0.0,top,R8,,,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,10k,smt
+102.69,-62.6,0.0,top,R9,,,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,220R,tht
+140.0,-109.0,0.0,top,S1,,,SW_Slide_SPDT_Straight_CK_OS102011MS2Q,Schiebeschalter,tht
+107.14,-97.7,90.0,top,U1,,,ESP32-DevKitC,ESP32-DevKitC V4,tht
+98.5,-78.65,0.0,top,U2,,,PinHeader_1x06_P2.54mm_Vertical,TP4056-Modul,tht
+161.5,-97.0,0.0,top,U5,,,PinHeader_1x04_P2.54mm_Vertical,"MT3608 auf 5,00V",tht
+126.19,-103.0,90.0,top,U6,,,PinHeader_1x04_P2.54mm_Vertical,GY-521 MPU-6050,tht
+126.19,-68.0,90.0,top,U7,,,PinHeader_1x04_P2.54mm_Vertical,GY-530 VL53L0X,tht
